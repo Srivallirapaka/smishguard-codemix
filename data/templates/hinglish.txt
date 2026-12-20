@@ -1,0 +1,80 @@
+scam|kyc|aapka bank account {aaj;kal} band ho jayega, turant KYC update karein [url]
+scam|kyc|{Priya grahak;Dear customer} aapka KYC khatam ho gaya hai, 24 ghante mein link kholkar bharein [url]
+scam|kyc|aapka PAN card bank se juda nahi hai, paise {ruk jayenge;freeze ho jayenge}, yahan jode [url]
+scam|kyc|main bank se bol raha hoon, aapka ATM card {block;band} ho gaya hai, number aur pin batayein [tel]
+scam|otp|aapke khate mein [amt] aane wale hain, {jo OTP aaya hai;OTP} is number par bhejein [tel]
+scam|otp|bhai galti se mera OTP aapke number par {chala gaya;aa gaya}, zara bata do please
+scam|otp|aapka SIM {aaj raat;kal} band hoga, chalu rakhne ke liye OTP batayein [tel]
+scam|prize|{Badhai ho;Mubarak ho}! aapne [amt] jeete hain, inaam lene ke liye click karein [url]
+scam|prize|aapka number lucky draw mein chuna gaya, {gaadi;sona;phone} paane ke liye [amt] bhejein [tel]
+scam|prize|KBC se [amt] ki lottery lagi hai, {manager;Rana ji} se baat karein [tel]
+scam|prize|{Diwali;Holi} offer, sabko muft recharge, yeh link 10 logon ko bhejo [url]
+scam|power|aapka bijli bill jama nahi hua, {aaj raat;aaj shaam} 9:30 baje connection kat jayega, officer ko call karein [tel]
+scam|power|gas connection band hone wala hai, {bill;jaankari} update karne ke liye yeh app dalein [url]
+scam|job|ghar baithe roz [amt] kamaye, {koi anubhav nahi chahiye;padhai zaroori nahi}, WhatsApp karein [tel]
+scam|job|video like karne ke paise, roz [amt] khate mein, {abhi judein;group mein aaiye} [url]
+scam|job|{railway;airport} mein naukri pakki, registration ke liye [amt] jama karein [tel]
+scam|job|aapka resume chun liya gaya, {bina interview;seedha} naukri, training fee [amt] bhejein [tel]
+scam|loan|5 minute mein [amt] ka loan, {bina kagaz;bina CIBIL}, pehle processing fee bharein [tel]
+scam|loan|loan nahi chukaya to aapki {photo;baatein} sabko bhej denge, abhi [amt] bharo [url]
+scam|loan|aapka loan manzoor ho gaya, paise paane ke liye {GST;insurance} ke [amt] bhejein [url]
+scam|parcel|aapka parcel customs mein {ruka;phansa} hua hai, chhudane ke liye [amt] bharein [url]
+scam|parcel|galat pate ki wajah se courier {wapas ja raha hai;nahi pahuncha}, pata badlein aur [amt] dein [url]
+scam|parcel|aapke naam ke parcel mein nasha mila hai, {giraftari;police case} se bachne ke liye call karein [tel]
+scam|police|{CBI;cyber cell} se bol rahe hain, aap par case hai, video call par rahein, kisi ko mat batana [tel]
+scam|police|aapki gaadi ka challan [amt] baaki hai, aaj nahi bhara to {gaadi zabt;licence radd} hogi [url]
+scam|family|mummy mera phone {kho gaya;toot gaya}, yeh naya number hai, jaldi [amt] bhej do, baad mein batata hoon
+scam|family|papa main {aspatal;thane} mein hoon, turant paise chahiye, is number par [amt] bhejo [tel]
+scam|family|aapke bete ka accident hua hai, {operation;ilaaj} ke liye [amt] abhi jama karein [tel]
+scam|upi|galti se aapko [amt] bhej diye, kripya {wapas kar dein;lauta dein} [tel]
+scam|upi|aapka cashback [amt] taiyar hai, {PIN dalkar;request accept karke} paayein [url]
+scam|upi|aapka saaman mujhe kharidna hai, {QR code;request} bheja hai, scan karke PIN dalo paise aayenge
+scam|invest|[amt] lagao, {hafte;mahine} mein double pao, pakki guarantee, abhi judein [url]
+scam|invest|hamare group ke share tips se sab {lakhon;paise} kama rahe hain, aap bhi aaiye [url]
+scam|govt|sarkari yojana mein aapko [amt] mile hain, {bank ki jaankari;Aadhaar number} yahan bharein [url]
+scam|govt|aapka ration card radd hoga, {aaj;kal} tak is app mein update karein [url]
+scam|refund|income tax ke [amt] wapas milenge, {khate ki jaankari;card number} yahan bharein [url]
+scam|refund|order radd hua, paise wapas chahiye to {AnyDesk;yeh app} dalkar code batayein [tel]
+scam|telecom|aapki chhat par tower lagega, mahine ke [amt] milenge, {agreement;file} fee bharein [tel]
+scam|telecom|SIM ko 5G mein badlein warna {network;signal} chala jayega, link dabayein [url]
+scam|match|aapke liye videsh se {tohfa;sona} bheja hai, customs fee [amt] bharkar le lein
+ham|otp|aapka OTP [otp] hai, ise kisi ko na batayein, bank {kabhi;kahin} nahi maangta
+ham|otp|login ke liye OTP [otp], 10 minute tak {chalega;valid rahega}, share na karein
+ham|bank|aapke khate mein [amt] {jama hue;aaye hain}, baaki rashi [amt]
+ham|bank|aapke khate se [amt] {ATM se;UPI se} nikale gaye, agar aapne nahi kiya to bank ko call karein
+ham|bank|savdhan! bank ke naam par aane wale nakli {link;call} se bachein, PIN kisi ko na dein
+ham|bank|bank {kal;aaj} band rahega, ATM chalu rahenge
+ham|bank|apna account number bhej do, {kiraye;bill} ke paise daalta hoon
+ham|bank|main KYC karane bank gaya tha, {ghanta bhar;bahut der} line mein laga raha
+ham|bill|aapka bijli bill [amt] aaya hai, {15 tareekh;mahine ke ant} tak jama karein, dhanyavaad
+ham|bill|bijli ka bill bhar diya kya? {aaj;kal} aakhri din hai
+ham|bill|aapka recharge [amt] {safal raha;ho gaya}, 28 din chalega
+ham|bill|{kal;aaj} 10 se 2 baje tak marammat ke karan bijli nahi rahegi
+ham|delivery|aapka parcel {aaj;kal} pahunchega, kripya ghar par rahein
+ham|delivery|order nikal gaya hai, delivery wala {thodi der;ghante bhar} mein aayega, OTP [otp] use batayein
+ham|delivery|bhaiya parcel {guard;padosi} ko de dena, main office mein hoon
+ham|family|mummy main {bus mein baith gaya;nikal gaya}, raat 9 baje tak aaunga
+ham|family|papa college ki fees {kal;is hafte} bharni hai, [amt] daal dena
+ham|family|khana kha liya? main {abhi;der se} office se aaya
+ham|family|ghar aate waqt {doodh;sabzi;phal} lete aana
+ham|family|nani ki tabiyat kharab thi, {doctor ko dikhaya;aspatal le gaye}, ab theek hain
+ham|family|phone ki battery khatam ho rahi hai, {dost;bhai} ke phone se message kar raha hoon, der hogi
+ham|friend|kal {film;movie} dekhne chalein? ticket main le lunga
+ham|friend|assignment ho gaya? mujhe {notes;thoda} bhej de yaar
+ham|friend|kal ka match dekha? {Kohli;Rohit} ne kya khela
+ham|friend|janamdin mubarak bhai! party {kab;kahan} de raha hai
+ham|friend|tune jo [amt] diye the, abhi {wapas bhej diye;phonepe kar diye}, dekh le
+ham|friend|yaar lagta hai lottery lag gayi, {naukri mil gayi;exam pass ho gaya}!
+ham|friend|is hafte {Goa;Manali} chalne ka plan banate hain, sabko bata de
+ham|work|sir {aaj;kal} main chhutti par hoon, tabiyat theek nahi hai
+ham|work|meeting ab {3 baje;4 baje} hogi, sab samay par aayein
+ham|work|aapka vetan [amt] khate mein {aa gaya;daal diya} hai, slip email par hai
+ham|work|aapka interview {somvaar;budhvaar} 11 baje hai, asli certificate layein, koi fees nahi hai
+ham|work|file bhej di hai, {dekh kar bataiye;check kar lijiye} sir
+ham|service|doctor ke saath aapka appointment {kal;shukravaar} 5 baje pakka hai
+ham|service|aapki train {ek;do} ghante der se chal rahi hai, kshama karein
+ham|service|school kal {baarish;tyohar} ke karan band rahega, bachchon ko bata dein
+ham|service|polio ki khuraak {ravivaar;kal} ko, bachchon ko zaroor layein, muft hai
+ham|service|aapki gaadi ki servicing ho gayi, bill [amt], {shaam tak;kal} le jaiye
+ham|festival|aapko aur aapke parivaar ko {Diwali;Holi;Eid} ki shubhkamnayein
+ham|festival|dukaan mein {Diwali;Holi} par kapdon par aadhi keemat, zaroor aaiye

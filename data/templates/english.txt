@@ -1,0 +1,36 @@
+scam|kyc|Your bank account will be {blocked;suspended} today. Complete your KYC immediately at [url]
+scam|kyc|Dear customer, your PAN is not linked. Transactions will {stop;freeze} tonight. Verify now [url]
+scam|otp|We are crediting [amt] to your account. Please {share;forward} the OTP you received to [tel]
+scam|prize|Congratulations! Your number was selected for a {car;gold coin;phone}. Pay [amt] delivery charges to claim [tel]
+scam|power|Your electricity will be disconnected at 9:30 {tonight;today} as your last bill was not updated. Call the officer on [tel]
+scam|job|Earn [amt] daily from home by liking videos. {No experience needed;Students welcome}. Join [url]
+scam|job|Your resume is shortlisted. Pay a refundable {training;registration} fee of [amt] to receive the offer letter [tel]
+scam|loan|Instant loan of [amt] approved without {documents;credit check}. Pay the processing fee first [url]
+scam|parcel|Your parcel is held at {customs;our warehouse}. Pay [amt] to release it [url]
+scam|parcel|Illegal items were found in a parcel in your name. Call now to avoid {arrest;a police case} [tel]
+scam|police|Traffic challan of [amt] is pending. Pay today or your {licence will be cancelled;vehicle will be seized} [url]
+scam|family|Hi mum, my phone {broke;got lost}, this is my new number. Please send [amt] urgently, will explain later
+scam|upi|I sent [amt] to you by mistake. Please {return;send back} the money to [tel]
+scam|upi|Your cashback of [amt] is waiting. {Enter your PIN;Accept the request} to receive it [url]
+scam|invest|Invest [amt] and double it in a {week;month}. Guaranteed returns, limited seats [url]
+scam|govt|You are eligible for a government {grant;scheme} of [amt]. Submit your bank details here [url]
+scam|refund|Your tax refund of [amt] is approved. Enter your {card;account} details to receive it [url]
+scam|telecom|Your SIM must be upgraded to 5G or you will lose {signal;service}. Tap here [url]
+ham|otp|Your OTP is [otp]. It is valid for 10 minutes. {Do not share it;Never share it} with anyone
+ham|bank|Your account was credited with [amt] {today;by transfer}. Available balance [amt]
+ham|bank|[amt] was debited from your account at {an ATM;a store}. If this was not you, call the number on your card
+ham|bank|Beware of fake {links;calls} in the name of your bank. Never share your PIN
+ham|bill|Your electricity bill is [amt]. Please pay by the {15th;end of the month}. Thank you
+ham|bill|Power will be off in your area from 10 to 2 {tomorrow;today} due to maintenance
+ham|delivery|Your parcel will be delivered {today;tomorrow}. Please give the OTP [otp] to the delivery agent
+ham|delivery|Please leave the parcel with {the guard;my neighbour}, I am at the office
+ham|family|Mom I have {boarded the bus;left the office}, will reach by 9 tonight
+ham|family|Dad, college fees are due {tomorrow;this week}, please transfer [amt]
+ham|family|Please bring {milk;vegetables;fruit} on your way home
+ham|friend|Shall we go for a {movie;walk} tomorrow? I will book the tickets
+ham|friend|Just sent back the [amt] I owed you, {check once;let me know}
+ham|work|Your interview is on {Monday;Wednesday} at 11. Please bring original certificates. There is no fee
+ham|work|Your salary of [amt] has been {credited;transferred}. The payslip is in your email
+ham|service|Your appointment with the doctor is confirmed for 5 pm {tomorrow;Friday}
+ham|service|School will be closed tomorrow due to {rain;the festival}. Please inform your children
+ham|festival|Wishing you and your family a very happy {Diwali;Sankranti;New Year}

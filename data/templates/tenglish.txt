@@ -1,0 +1,116 @@
+# label|scenario|template    {a;b;c} = choose one, [amt] [url] [tel] [otp] = filled slots
+scam|kyc|mee bank account {ivala;ee roju;repu} block avthundi, ventane KYC update cheyandi [url]
+scam|kyc|{Dear customer;Priyamaina customer}, mee KYC expire ayyindi. {24 gantallo;ee roju lopu} update cheyakapothe account close avthundi [url]
+scam|kyc|mee Aadhaar bank tho link avvaledu, dabbulu {aagipothayi;freeze avthayi}. ikkada link cheskondi [url]
+scam|kyc|mee PAN card inactive ayyindi. {malli active cheyadaniki;problem lekunda undadaniki} ee link open chesi details ivvandi [url]
+scam|kyc|bank nundi {matladuthunnam;call chesthunnam}, mee ATM card block ayyindi, card number mariyu pin cheppandi [tel]
+scam|otp|mee account lo [amt] {credit avvali;vesthunnam}, vachina OTP ee number ki pampandi [tel]
+scam|otp|sir {porapatuna;thappuga} naa OTP mee number ki vachindi, konchem adi cheppandi please
+scam|otp|mee SIM {ee roju;repu} band avthundi, continue avvalante vachina OTP cheppandi [tel]
+scam|otp|WhatsApp verification kosam mee phone ki code vasthundi, adi {naaku forward cheyandi;ventane pampandi}
+scam|prize|{Congratulations;Subhakankshalu}! meeru [amt] gelicharu. prize teeskovadaniki [url] click cheyandi
+scam|prize|mee number lucky draw lo select ayyindi, {car;bike;gold} gelicharu. delivery charges [amt] pampandi [tel]
+scam|prize|{Sankranthi;Dasara;Deepavali} offer! prathi okkariki free recharge, ee link ni 10 mandiki share cheyandi [url]
+scam|prize|KBC lottery lo mee number ki [amt] vachayi. {manager ni contact cheyandi;manager tho matladandi} [tel]
+scam|prize|mee reward points ee roju tho {ayipothayi;expire avthayi}, ippude cash ga marchukondi [url]
+scam|power|mee current bill kattaledu, {ee raatri;ee roju} 9:30 ki power cut chestham. ventane officer ki call cheyandi [tel]
+scam|power|last month bill update avvaledu, {karentu;current} connection teesestham. [amt] ee link lo kattandi [url]
+scam|power|mee gas connection cancel avthundi, {details update;bill verify} cheyadaniki ee app install cheskondi [url]
+scam|job|intlo kurchoni roju ki [amt] sampadinchandi, {experience avasaram ledu;chaduvu tho pani ledu}. WhatsApp cheyandi [tel]
+scam|job|YouTube videos like cheste chalu, roju [amt] mee account lo vesthamu. join avvandi {telegram lo;ikkada} [url]
+scam|job|{Amazon;airport;railway} lo udyogam ready ga undi, registration fee [amt] kadithe offer letter isthamu [tel]
+scam|job|part time pani kavala? {students;housewives} ki manchi avakasham, mundu [amt] deposit cheyali [tel]
+scam|job|mee resume select ayyindi, interview lekunda {direct;ventane} job. training kosam [amt] pampandi [tel]
+scam|loan|5 nimishallo [amt] loan, {CIBIL avasaram ledu;documents avasaram ledu}. processing fee mundu kattandi [tel]
+scam|loan|mee loan approve ayyindi! amount teeskovadaniki {insurance;GST} charges [amt] ippude pampandi [url]
+scam|loan|mee loan kattakapothe mee contacts andariki {photos;messages} pampisthamu, ventane [amt] kattandi [url]
+scam|loan|takkuva vaddi ki personal loan, {Aadhaar photo;bank details} pampandi chalu [tel]
+scam|parcel|mee parcel customs lo {aagipoyindi;undipoyindi}, vidudala cheyadaniki [amt] kattandi [url]
+scam|parcel|address thappu valla mee courier {return avthundi;deliver avvaledu}. ikkada address marchandi, [amt] fee [url]
+scam|parcel|mee peru meeda vachina parcel lo drugs dorikayi, {police case;arrest} kakunda undalante call cheyandi [tel]
+scam|police|{CBI;cyber police} nundi matladuthunnam, mee meeda case undi. video call lo undandi, evariki cheppakandi [tel]
+scam|police|mee vehicle ki challan undi [amt], ee roju kattakapothe {bandi seize;licence cancel} chestham [url]
+scam|police|court notice: meeru {tax;fine} kattaledu, arrest kakunda undadaniki [amt] ventane pampandi [tel]
+scam|family|amma naa phone {padipoyindi;poyindi}, idi naa kotha number. urgent ga [amt] pampu, tarvatha cheptha
+scam|family|nanna nenu {hospital;police station} lo unna, konchem dabbulu kavali, ee number ki [amt] pampandi [tel]
+scam|family|anna nenu {mee friend ni;Ravi ni}, accident ayyindi, [amt] phonepe chey, repu icchestha [tel]
+scam|family|mee abbayi ki accident ayyindi, operation kosam [amt] {ippude;ventane} kattali, ee number ki pampandi [tel]
+scam|upi|porapatuna mee phonepe ki [amt] pampanu, dayachesi {thirigi pampandi;return cheyandi} [tel]
+scam|upi|mee cashback [amt] ready ga undi, {PIN enter chesi;request accept chesi} teeskondi [url]
+scam|upi|mee OLX item nenu konukuntanu, {QR code;request} pampanu, scan chesi PIN kottandi dabbulu vasthayi
+scam|upi|UPI service ee roju aagipothundi, {continue cheyadaniki;malli start cheyadaniki} [url] lo PIN ivvandi
+scam|invest|[amt] pettandi, {vaaram lo;nelalo} double avthundi, guarantee. ippude join avvandi [url]
+scam|invest|maa telegram group lo share tips tho andaru {lakshalu;dabbulu} sampadisthunnaru, meeru kuda randi [url]
+scam|invest|bitcoin lo konchem pettubadi petti {ekkuva labham;pedda labham} pondandi, risk ledu [tel]
+scam|invest|takkuva dharaku plot, {ee roju;repu} maathrame offer, token amount [amt] ventane pampandi [tel]
+scam|govt|PM scheme lo meeku [amt] vachayi, {bank details;Aadhaar number} ivvandi ikkada [url]
+scam|govt|rythu bandhu dabbulu mee account lo padaledu, {verify;correct} cheyadaniki ee link nokkandi [url]
+scam|govt|mee ration card cancel avthundi, {ee roju;repu} lopu ee app lo update cheyandi [url]
+scam|govt|meeku free {laptop;scooty;cycle} scheme lo vachindi, registration kosam [amt] kattandi [url]
+scam|refund|mee income tax refund [amt] ready, {teeskovadaniki;account lo padadaniki} bank details nimpandi [url]
+scam|refund|mee order cancel ayyindi, refund kosam {AnyDesk;ee app} install chesi code cheppandi [tel]
+scam|refund|ticket cancel ayyindi, dabbulu thirigi ravalante {card details;UPI PIN} ivvandi [url]
+scam|telecom|mee SIM 5G ki marchali, lekapothe {signal;network} pothundi. ee link nokkandi [url]
+scam|telecom|free ga {3 nelalu;oka samvatsaram} recharge, modati 100 mandiki maathrame, twaraga claim cheyandi [url]
+scam|telecom|mee number tower ki select ayyindi, nelaki [amt] adde vasthundi, {application;agreement} fee kattandi [tel]
+scam|match|mee profile naaku nachindi, {foreign nundi gift;gold gift} pampanu, customs fee [amt] kattandi
+scam|match|matrimony lo mee kosam manchi sambandham undi, {photo;details} chudalante [amt] kattandi [tel]
+ham|otp|mee OTP [otp]. idi evariki cheppakandi, bank vallu {eppudu;kuda} adagaru
+ham|otp|login OTP [otp], 10 nimishalu {pani chesthundi;valid untundi}. share cheyakandi
+ham|bank|mee account lo [amt] {jama ayyindi;credit ayyindi}. balance [amt]
+ham|bank|mee account nundi [amt] debit ayyindi {ATM lo;UPI dwara}. meeru cheyakapothe bank ki call cheyandi
+ham|bank|bank ku {repu;ee roju} selavu, ATM lu pani chesthayi
+ham|bank|jagratha! bank peru tho vache fake {links;calls} nammakandi, mee PIN evariki ivvakandi
+ham|bank|mee EMI [amt] {5 va thedi;repu} account nundi katt avthundi, balance unchandi
+ham|bank|nee account number pampu, {rent;bill} dabbulu vestha
+ham|bank|nenu bank ki velli KYC update chesi vachanu, {gantasepu;chala sepu} line lo unna
+ham|bill|mee current bill [amt] vachindi, {15 va thedi;nelakhari} lopu kattandi. dhanyavadalu
+ham|bill|mee recharge [amt] {successful ga ayyindi;poorthi ayyindi}, 28 rojulu untundi
+ham|bill|current bill kattava? {repu last date;ivala last date}
+ham|bill|{repu;ivala} 10 nundi 2 varaku mee area lo power undadu, maintenance pani undi
+ham|bill|gas cylinder book chesanu, {repu;ellundi} vasthundi, [amt] ready ga pettu
+ham|delivery|mee parcel {ee roju;repu} deliver avthundi, intlo undandi
+ham|delivery|mee order bayaluderindi, delivery boy {konchem sepatlo;ganta lo} vasthadu. OTP [otp] athaniki cheppandi
+ham|delivery|anna parcel {gate daggara;watchman daggara} petti vellandi, nenu office lo unna
+ham|delivery|courier vachindi, nenu teeskunnanu, {table meeda;gadilo} pettanu
+ham|family|amma nenu {bus ekkanu;bayaluderanu}, raatri 9 ki vastha
+ham|family|nanna college fees {repu;ee vaaram} kattali, [amt] account lo veyandi
+ham|family|tinnava? nenu office nundi {ippude;late ga} vachanu
+ham|family|raa ra intiki, amma {biryani;pulihora;gutti vankaya} chesindi
+ham|family|akka pelli shopping ki {eppudu;ekkadiki} veldam? nenu ready
+ham|family|thammudu exam baaga rasadu, {results;marks} vache vaaram vasthayi
+ham|family|ammamma ki ontlo bagoledu, {hospital ki teeskellamu;doctor ni chusamu}, ippudu parledu
+ham|family|intiki vachetappudu {paalu;kooragayalu;pandlu} teesukura
+ham|family|nenu train lo unna, signal ledu, {digaka;cherukunnaka} call chestha
+ham|family|naa phone charging ayipoyindi, {anna;friend} phone nundi message chesthunna, late avthundi
+ham|friend|rey {cinema;movie} ki veldama repu? tickets nenu book chestha
+ham|friend|assignment ayyinda? naaku {konchem;notes} pampu ra
+ham|friend|bava ninna match chusava, {Kohli;Rohit} baaga aadadu
+ham|friend|happy birthday ra! party {eppudu;ekkada} isthunnav
+ham|friend|nenu ivala {gym ki;class ki} ravatledu, meeru vellandi
+ham|friend|ninna nuvvu icchina [amt] ippude {phonepe chesa;pampanu}, chusuko
+ham|friend|enti ra call {ethatledu;lift cheyatledu}, busy ga unnava
+ham|friend|ee weekend {Vizag;Araku;Hampi} trip plan cheddam, andariki cheppu
+ham|friend|lottery gelichinattu undi ra, {job vachindi;exam pass ayyanu}!
+ham|friend|bayata {varsham;enda} chala undi, konchem aagi bayaluderu
+ham|friend|group project lo nee part {poorthi chey;pampu}, repu submit cheyali
+ham|work|sir {repu;ee roju} nenu leave teeskuntunnanu, ontlo bagoledu
+ham|work|meeting {3 gantalaki;4 gantalaki} marindi, andaru time ki randi
+ham|work|mee jeetham [amt] account lo {padindi;vesamu}, slip email lo undi
+ham|work|mee interview {somavaram;budhavaram} 11 gantalaki, original certificates teesukurandi. fees emi ledu
+ham|work|file pampanu, {chusi cheppandi;check cheyandi} sir, marpulu unte chestha
+ham|work|anna shop {teesara;eppudu teestharu}? konchem saamanu kavali
+ham|work|plumber ki call chesanu, {sayantram;repu udayam} vasthadu
+ham|service|mee appointment doctor garitho {repu;sukravaram} 5 gantalaki confirm ayyindi
+ham|service|mee bus ticket confirm ayyindi, {seat 12;seat 24}, raatri 10 ki bayaluderuthundi
+ham|service|library pusthakam {repu lopu;ee vaaram} thirigi ivvandi, lekapothe fine untundi
+ham|service|school ku repu selavu, {varsham;pandaga} karananga. pillalaki cheppandi
+ham|service|{parents;thallidandrula} meeting shanivaram 10 gantalaki, thappakunda randi
+ham|service|polio chukkalu {aadivaram;repu}, mee pillalani teesukurandi, uchitham
+ham|service|mee bandi servicing ayyindi, [amt] bill, {sayantram lopu;repu} teesukellandi
+ham|service|mee train {ganta;rendu gantalu} late ga nadusthundi, kshaminchandi
+ham|service|water tanker {udayam;sayantram} vasthundi, bindelu ready ga pettukondi
+ham|service|rythulaki suchana: {repu;ellundi} bhari varshalu, panta jagratha
+ham|festival|meeku mee kutumbaniki {Sankranthi;Ugadi;Dasara} subhakankshalu
+ham|festival|{Vinayaka chavithi;Bonalu} ki intiki randi, andaram kaluddam
+ham|festival|shop lo {Dasara;Ugadi} offer undi, cheeralu sagam dharake, meeru kuda randi
